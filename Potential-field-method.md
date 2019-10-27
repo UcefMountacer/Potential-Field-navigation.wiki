@@ -2,7 +2,8 @@
 
 the method consists in determining a trajectory that allows a mobile robot to reach a desired position while avoiding the obstacles associated with the system evolution environment. The method studied is based on the mathematical notion of the potential fields.
 
-![](https://raw.githubusercontent.com/UcefMountacer/Potential-Field-navigation/master/ellipse%20pas%20prise%20en%20consid%C3%A9ration.JPG)
+![ellipse pas prise en considération](https://user-images.githubusercontent.com/47783157/67629046-8604d500-f870-11e9-807e-409049aa91e5.JPG)
+
 
 The mobile robot is considered to be a particle whose position is noted moving along the lines of current of a potential obtained by the perception of the environment (laser scanner,
 sonar...). The force F(q) acting on the robot at a given position q=[x,y] is defined as being proportional to the gradient
@@ -49,10 +50,10 @@ The Matlab and Arduino codes show this clearly!
 
 ### Hardware
 
-![](https://raw.githubusercontent.com/UcefMountacer/Potential-Field-navigation/master/robot-diff.png)
+![robot-diff](https://user-images.githubusercontent.com/47783157/67629048-92892d80-f870-11e9-9c5e-a378335a1d5d.png)
 
 The robot used is the one above from [Mr.Robotics](https://www.mr-robotics.com/fr/)
 
 The development borad is the Teensy 3.5 based on ARM Cortex 4, as long as different modules, all in a single printed circuit:
 
-![](https://raw.githubusercontent.com/UcefMountacer/Potential-Field-navigation/master/52651791_322648191699890_3505238147317366784_n.jpg)
+![teensy](https://user-images.githubusercontent.com/47783157/67629050-a2a10d00-f870-11e9-9d8c-9d39ec4d4a66.jpg)
