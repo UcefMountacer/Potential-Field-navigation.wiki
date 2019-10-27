@@ -2,7 +2,8 @@
 
 the method consists in determining a trajectory that allows a mobile robot to reach a desired position while avoiding the obstacles associated with the system evolution environment. The method studied is based on the mathematical notion of the potential fields.
 
-![ellipse pas prise en considération](https://user-images.githubusercontent.com/47783157/67629046-8604d500-f870-11e9-807e-409049aa91e5.JPG)
+![Capture](https://user-images.githubusercontent.com/47783157/67629056-d2e8ab80-f870-11e9-9902-eb4a0b7f24da.JPG)
+_with different parameters
 
 
 The mobile robot is considered to be a particle whose position is noted moving along the lines of current of a potential obtained by the perception of the environment (laser scanner,
